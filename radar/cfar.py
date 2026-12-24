@@ -11,9 +11,9 @@ and shows the adaptive threshold on a profile with three targets and a step in
 the noise floor.
 
 Source: radar-sonar-systems-mastery/01-radar-fundamentals/radar_processing_lab.py
-(that version computes alpha from the cells on one side, 16, while averaging
-both sides, 32, so its real false-alarm rate is about 5e-4 instead of 1e-3;
-this copy uses the total count).
+(that version used to compute alpha from the cells on one side, 16, while
+averaging both sides, 32, so its real false-alarm rate was about 5e-4 instead
+of 1e-3).
 """
 
 import sys
