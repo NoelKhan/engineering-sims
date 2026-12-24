@@ -46,7 +46,7 @@ def simulate(periods=1000):
     for _ in range(periods):
         for j in range(STEPS_PER_PERIOD):
             z = (m_on if j < n_on else m_off) @ z
-            if z[0] < 0:  # diode blocks: discontinuous conduction (not reached with these values)
+            if z[0] < 0:  # diode blocks: happens during start-up, not in steady state
                 z[0] = 0.0
             k += 1
             out[k] = z[:2]
